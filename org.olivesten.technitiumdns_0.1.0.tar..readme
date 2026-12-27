@@ -1,0 +1,7 @@
+In swedish
+First version, changes to UI will come like changing variables via GUI.
+Edit config files for your enviroment.
+Change HOSTNAME to your servers hostname.
+Change IP-ADRESS to your servers IP, let the port :5380 stay.
+Change TOKEN to your servers token.
+The globe to the right of your servers hostname will open the admin-wenUI.
